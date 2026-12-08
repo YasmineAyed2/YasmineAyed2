@@ -94,15 +94,6 @@ A schema-aware assistant with a **Chainlit** UI that lets business users query a
 
 ---
 
-## 📈 GitHub stats
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YasmineAyed2&show_icons=true&hide_border=true&count_private=true" alt="GitHub stats">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YasmineAyed2&layout=compact&hide_border=true" alt="Top languages">
-</p>
-
----
-
 ## 📫 Let's connect
 If you're building AI solutions for real-world processes, I'd love to chat.
 
