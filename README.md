@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/yasmine-ayed2"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:yasmine_ayed@outlook.com"><img src="https://img.shields.io/badge/Email-yasmine__ayed@outlook.com-0078D4?style=flat&logo=microsoftoutlook&logoColor=white" alt="Email"></a>
   <img src="https://img.shields.io/badge/Based%20in-Munich%2C%20Germany-lightgrey?style=flat&logo=googlemaps&logoColor=white" alt="Munich">
 </p>
